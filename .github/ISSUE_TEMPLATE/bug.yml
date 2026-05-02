@@ -1,0 +1,41 @@
+name: Bug Report
+description: File a bug report
+title: "[Bug] "
+labels: ["· BUG", "NEW"]
+body:
+  - type: input
+    id: issue
+    attributes:
+      label: Issue
+      description: What is the issue?
+      placeholder: "e.g., Button not working when clicked"
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: Please provide a detailed description of the problem.
+      placeholder: "Steps to reproduce, expected vs actual behavior..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots
+      description: If applicable, add screenshots to help explain your issue.
+      placeholder: "Drag and drop images or paste image URLs here."
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: Please paste any relevant error logs or console output.
+      placeholder: "Paste your logs here..."
+      render: shell
+    validations:
+      required: true
