@@ -1,7 +1,7 @@
 name: Bug Report
 description: File a bug report
 title: "[Bug] "
-labels: ["· BUG", "NEW"]
+labels: ["· Bug", "NEW"]
 body:
   - type: input
     id: issue
